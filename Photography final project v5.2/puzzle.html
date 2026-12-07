@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description"
+        content="Play a six-by-six table-based photography puzzle inspired by console photo applications.">
+    <meta name="keywords"
+        content="virtual photography, game photography, Forza Horizon, Ghost Recon Wildlands, Ace Combat, portfolio">
+    <title>Photo Puzzle | Sam Photography</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+
+<body>
+    <header class="site-header"><a class="brand" href="home.html">SAM | PHOTOGRAPHY</a>
+        <nav aria-label="Primary navigation"><a href="home.html" class="">Home</a><a href="gallery.html"
+                class="">Gallery</a><a href="about.html" class="">About</a><a href="contact.html"
+                class="">Feedback</a><a href="puzzle.html" class="active">Photo Puzzle</a></nav>
+    </header>
+    <main class="page-shell">
+        <header><small>Interactive table project</small>
+            <h1>Photo Puzzle</h1>
+            <p class="lede">A Wii-inspired image puzzle built with a semantic HTML table.</p>
+        </header>
+        <div class="two-column">
+            <section class="puzzle-panel panel">
+                <h2>Reference Photograph</h2><img class="reference-image" src="images/one-shot.jpg"
+                    alt="One Shot reference image">
+                <p><strong>One Shot</strong> is the completed reference. Use the controls to scramble or restore the
+                    table tiles.</p>
+            </section>
+            <section class="puzzle-panel panel">
+                <h2>Six-by-Six Puzzle</h2>
+                <table class="photo-puzzle">
+                    <thead>
+                        <tr>
+                            <th colspan="6">One Shot Photo Puzzle</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="tile" colspan="2" rowspan="2" style="background-position:0% 0%">Piece 1</td>
+                            <td class="tile" style="background-position:40% 0%">Piece 3</td>
+                            <td class="tile" style="background-position:60% 0%">Piece 4</td>
+                            <td class="tile" style="background-position:80% 0%">Piece 5</td>
+                            <td class="tile" style="background-position:100% 0%">Piece 6</td>
+                        </tr>
+                        <tr>
+                            <td class="tile" style="background-position:40% 20%">Piece 9</td>
+                            <td class="tile" style="background-position:60% 20%">Piece 10</td>
+                            <td class="tile" style="background-position:80% 20%">Piece 11</td>
+                            <td class="tile" style="background-position:100% 20%">Piece 12</td>
+                        </tr>
+                        <tr>
+                            <td class="tile" style="background-position:0% 40%">Piece 13</td>
+                            <td class="tile" style="background-position:20% 40%">Piece 14</td>
+                            <td class="tile" style="background-position:40% 40%">Piece 15</td>
+                            <td class="tile" style="background-position:60% 40%">Piece 16</td>
+                            <td class="tile" style="background-position:80% 40%">Piece 17</td>
+                            <td class="tile" style="background-position:100% 40%">Piece 18</td>
+                        </tr>
+                        <tr>
+                            <td class="tile" style="background-position:0% 60%">Piece 19</td>
+                            <td class="tile" style="background-position:20% 60%">Piece 20</td>
+                            <td class="tile" style="background-position:40% 60%">Piece 21</td>
+                            <td class="tile" style="background-position:60% 60%">Piece 22</td>
+                            <td class="tile" style="background-position:80% 60%">Piece 23</td>
+                            <td class="tile" style="background-position:100% 60%">Piece 24</td>
+                        </tr>
+                        <tr>
+                            <td class="tile" style="background-position:0% 80%">Piece 25</td>
+                            <td class="tile" style="background-position:20% 80%">Piece 26</td>
+                            <td class="tile" style="background-position:40% 80%">Piece 27</td>
+                            <td class="tile" style="background-position:60% 80%">Piece 28</td>
+                            <td class="tile" style="background-position:80% 80%">Piece 29</td>
+                            <td class="tile" style="background-position:100% 80%">Piece 30</td>
+                        </tr>
+                        <tr>
+                            <td class="tile" style="background-position:0% 100%">Piece 31</td>
+                            <td class="tile" style="background-position:20% 100%">Piece 32</td>
+                            <td class="tile" style="background-position:40% 100%">Piece 33</td>
+                            <td class="tile" style="background-position:60% 100%">Piece 34</td>
+                            <td class="tile" style="background-position:80% 100%">Piece 35</td>
+                            <td class="tile" style="background-position:100% 100%">Piece 36</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="6">Six columns and six rows, including a two-column by two-row featured tile.
+                            </td>
+                        </tr>
+                    </tfoot>
+                </table>
+                <div class="puzzle-buttons"><button id="shuffle-puzzle" class="primary-button"
+                        type="button">Scramble</button><button id="reset-puzzle" class="primary-button"
+                        type="button">Reset</button></div>
+            </section>
+        </div>
+    </main>
+    <script src="scripts/puzzle.js"></script>
+    <footer class="site-footer">
+        <p>&copy; 2026 Sam Photography</p>
+        <p><a href="contact.html">Contact and feedback</a> · <button id="problem-link" type="button">Have problems?
+                Click here</button></p>
+    </footer><button id="music-toggle" class="music-toggle" type="button"
+        title="Toggle background music">♪</button><audio id="background-music" loop preload="auto">
+        <source src="audio/soundtrack.mp3" type="audio/mpeg">
+    </audio>
+    <div id="problem-screen" aria-hidden="true"><iframe id="problem-video"
+            title="Windows Update Screen REAL COUNT 12 hours 4K Resolution"
+            allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><button
+            id="problem-exit" type="button">Exit</button></div>
+    <script src="scripts/site.js"></script>
+</body>
+
+</html>

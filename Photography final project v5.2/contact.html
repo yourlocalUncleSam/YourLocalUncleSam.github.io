@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description"
+        content="Send portfolio feedback and choose which virtual photography collections should be expanded.">
+    <meta name="keywords"
+        content="virtual photography, game photography, Forza Horizon, Ghost Recon Wildlands, Ace Combat, portfolio">
+    <title>Feedback | Sam Photography</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+
+<body>
+    <header class="site-header"><a class="brand" href="home.html">SAM | PHOTOGRAPHY</a>
+        <nav aria-label="Primary navigation"><a href="home.html" class="">Home</a><a href="gallery.html"
+                class="">Gallery</a><a href="about.html" class="">About</a><a href="contact.html"
+                class="active">Feedback</a><a href="puzzle.html" class="">Photo Puzzle</a></nav>
+    </header>
+    <main class="page-shell">
+        <header><small>Portfolio feedback</small>
+            <h1>Tell Me What Stood Out</h1>
+            <p class="lede">Got any reccommendations? Let me know! (not connected to a server as of 11/30/26)</p>
+        </header>
+        <div class="two-column">
+            <section>
+                <form class="feedback-form" action="#" method="get">
+                    <div><label for="name">Name</label><input id="name" name="name" type="text" required></div>
+                    <div><label for="phone">Telephone</label><input id="phone" name="phone" type="tel"
+                            placeholder="555-555-5555"></div>
+                    <div><label for="email">Email</label><input id="email" name="email" type="email" required></div>
+                    <fieldset>
+                        <legend>Favorite portfolio area</legend>
+                        <div class="choice-list"><label><input type="radio" name="favorite-area" value="automotive"
+                                    required> Automotive photography</label><label><input type="radio"
+                                    name="favorite-area" value="aviation"> Aviation and action</label><label><input
+                                    type="radio" name="favorite-area" value="landscape"> Landscape and weather</label>
+                        </div>
+                    </fieldset>
+                    <fieldset>
+                        <legend>Collections to expand</legend>
+                        <div class="choice-list"><label><input type="checkbox" name="expand" value="wildlands"> Ghost
+                                Recon Wildlands</label><label><input type="checkbox" name="expand" value="forza"> Forza
+                                Horizon</label><label><input type="checkbox" name="expand" value="ace-combat"> Ace
+                                Combat</label><label><input type="checkbox" name="expand" value="battlefield">
+                                Battlefield</label></div>
+                    </fieldset>
+                    <div><label for="comments">Comments</label><textarea id="comments" name="comments"
+                            placeholder="Which photographs, categories, or techniques stood out?"></textarea></div>
+                    <div class="form-actions"><button type="submit">Submit feedback</button><button type="reset">Reset
+                            form</button></div>
+                </form>
+            </section>
+            <aside class="panel">
+                <h2>What Actually Helps Me?</h2>
+                <p>if you've got a problem with a photograph, tell me the name of it and what you don't like. if it's some positive feedback, I'd appreciate that here too! :)</p>
+                <ul>
+                    <li>Favorite image title</li>
+                    <li>Strongest gallery category</li>
+                    <li>Images that feel repetitive</li>
+                    <li>Ideas for future collections</li>
+                </ul>
+            </aside>
+        </div>
+    </main>
+    <footer class="site-footer">
+        <p>&copy; 2026 Sam Photography</p>
+        <p><a href="contact.html">Contact and feedback</a> · <button id="problem-link" type="button">Have problems?
+                Click here</button></p>
+    </footer><button id="music-toggle" class="music-toggle" type="button"
+        title="Toggle background music">♪</button><audio id="background-music" loop preload="auto">
+        <source src="audio/soundtrack.mp3" type="audio/mpeg">
+    </audio>
+    <div id="problem-screen" aria-hidden="true"><iframe id="problem-video"
+            title="Windows Update Screen REAL COUNT 12 hours 4K Resolution"
+            allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><button
+            id="problem-exit" type="button">Exit</button></div>
+    <script src="scripts/site.js"></script>
+</body>
+
+</html>

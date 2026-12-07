@@ -1,0 +1,63 @@
+@media print {
+    body {
+        background: #fff;
+        color: #000;
+        font-family: Georgia, serif
+    }
+
+    .site-header nav,
+    .music-toggle,
+    #problem-screen,
+    .tools,
+    .lightbox,
+    .video-embed,
+    .button,
+    .form-actions {
+        display: none !important
+    }
+
+    .site-header {
+        position: static;
+        background: #fff;
+        color: #000;
+        border-bottom: 1px solid #000
+    }
+
+    .brand {
+        color: #000
+    }
+
+    .page-shell {
+        max-width: none;
+        padding: 1rem
+    }
+
+    .photo-grid {
+        columns: 2
+    }
+
+    .photo-card,
+    .panel,
+    fieldset {
+        background: #fff;
+        color: #000;
+        border: 1px solid #777;
+        break-inside: avoid
+    }
+
+    .photo-card p,
+    .photo-card span,
+    .panel p {
+        color: #222
+    }
+
+    a[href]::after {
+        content: " (" attr(href) ")";
+        font-size: .8em
+    }
+
+    .site-footer {
+        color: #000;
+        border-color: #000
+    }
+}

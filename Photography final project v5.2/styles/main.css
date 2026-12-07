@@ -1,0 +1,520 @@
+@import url("print.css") print;
+
+:root {
+    --bg: #07090d;
+    --panel: #10141b;
+    --text: #f4f2ec;
+    --muted: #9fa8b5;
+    --accent: #ffae50;
+    --line: #282e38
+}
+
+* {
+    box-sizing: border-box
+}
+
+html {
+    scroll-behavior: smooth
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Segoe UI", system-ui, sans-serif;
+    font-size: 16px;
+    line-height: 1.55
+}
+
+a {
+    color: inherit
+}
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 20px;
+    background: #07090dee;
+    border-bottom: 1px solid #ffffff14;
+    backdrop-filter: blur(14px)
+}
+
+.brand {
+    text-decoration: none;
+    font-weight: 800;
+    letter-spacing: .08em
+}
+
+.site-header nav {
+    display: flex;
+    gap: 4px;
+    flex-wrap: wrap
+}
+
+.site-header nav a {
+    padding: 9px 12px;
+    border-radius: 99px;
+    color: #b8bec7;
+    text-decoration: none
+}
+
+.site-header nav a:hover,
+.site-header nav a:focus,
+.site-header nav a.active {
+    background: #fff;
+    color: #111
+}
+
+.hero {
+    min-height: 86vh;
+    background: linear-gradient(90deg, #030407e8, #03040755 58%, #03040718), url("../images/one-shot.jpg") center/cover;
+    display: flex;
+    align-items: end
+}
+
+.hero-inner,
+.page-shell {
+    max-width: 1320px;
+    width: 100%;
+    margin: auto;
+    padding: 5rem 2rem
+}
+
+.hero-inner {
+    padding-bottom: 6rem
+}
+
+h1 {
+    font-size: clamp(3.8rem, 10vw, 8rem);
+    line-height: .84;
+    letter-spacing: -.06em;
+    margin: .2em 0
+}
+
+h2 {
+    font-size: clamp(2rem, 4vw, 4rem);
+    letter-spacing: -.04em
+}
+
+h3 {
+    margin: .35rem 0
+}
+
+.lede {
+    max-width: 780px;
+    color: #d0d5dc;
+    font-size: 1.2rem
+}
+
+.button,
+button,
+input,
+textarea,
+select {
+    font: inherit
+}
+
+.button,
+.primary-button {
+    display: inline-block;
+    border: 0;
+    border-radius: 99px;
+    padding: 10px 14px;
+    background: #fff;
+    color: #111;
+    font-weight: 750;
+    text-decoration: none;
+    cursor: pointer
+}
+
+.button:hover,
+.primary-button:hover {
+    background: var(--accent)
+}
+
+small {
+    color: var(--accent);
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: .1em
+}
+
+.two-column {
+    display: grid;
+    grid-template-columns: minmax(0, 1.35fr) minmax(280px, .65fr);
+    gap: 2rem
+}
+
+.panel,
+.photo-card,
+fieldset,
+.puzzle-panel {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 14px
+}
+
+.panel {
+    padding: 1.3rem
+}
+
+.photo-grid {
+    columns: 3 330px;
+    column-gap: 14px
+}
+
+.photo-card {
+    break-inside: avoid;
+    margin: 0 0 14px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: .2s
+}
+
+.photo-card:hover,
+.photo-card:focus {
+    transform: translateY(-3px);
+    border-color: #667080
+}
+
+.photo-card img {
+    width: 100%;
+    display: block
+}
+
+.card-copy {
+    padding: 13px
+}
+
+.card-copy p {
+    color: #c4cad2;
+    margin: .3rem 0
+}
+
+.card-copy span {
+    color: var(--muted);
+    font-size: .84rem
+}
+
+.tools {
+    position: sticky;
+    top: 70px;
+    z-index: 8;
+    display: grid;
+    grid-template-columns: 1.7fr 1fr 1fr;
+    gap: 8px;
+    padding: 12px;
+    background: #0b0f15ef;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    margin-bottom: 18px
+}
+
+.tools input,
+.tools select,
+input,
+textarea {
+    min-width: 0;
+    padding: 10px;
+    background: #111720;
+    color: #fff;
+    border: 1px solid #424b58;
+    border-radius: 9px
+}
+
+.hidden {
+    display: none !important
+}
+
+.site-footer {
+    max-width: 1320px;
+    margin: 60px auto 0;
+    padding: 24px 2rem;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem
+}
+
+.site-footer button {
+    border: 0;
+    background: transparent;
+    color: inherit;
+    text-decoration: underline;
+    cursor: pointer
+}
+
+.music-toggle {
+    position: fixed;
+    z-index: 25;
+    right: 18px;
+    bottom: 18px;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: 1px solid #ffffff38;
+    background: #07090ddd;
+    color: #fff;
+    cursor: pointer
+}
+
+.lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 40;
+    background: #04060aed
+}
+
+.lightbox.open {
+    display: grid;
+    place-items: center;
+    padding: 20px
+}
+
+.lightbox img {
+    max-width: 96vw;
+    max-height: 80vh
+}
+
+.lightbox-copy {
+    position: fixed;
+    left: 4vw;
+    bottom: 3vh;
+    max-width: 720px;
+    text-shadow: 0 2px 15px #000
+}
+
+.lightbox-close {
+    position: fixed;
+    right: 18px;
+    top: 18px;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: 0
+}
+
+.about-list li {
+    margin: .5rem 0
+}
+
+blockquote {
+    margin: 2rem 0;
+    padding: 1rem 1.4rem;
+    border-left: 5px solid var(--accent);
+    background: #10141b;
+    color: #d8dde3;
+    font-size: 1.2rem
+}
+
+figure {
+    margin: 0
+}
+
+figure img {
+    width: 100%;
+    border-radius: 12px
+}
+
+figcaption {
+    color: var(--muted);
+    padding-top: .6rem
+}
+
+.video-embed {
+    aspect-ratio: 16/9;
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    background: #000
+}
+
+.video-embed iframe {
+    width: 100%;
+    height: 100%;
+    border: 0
+}
+
+.feedback-form {
+    display: grid;
+    gap: 1rem
+}
+
+.feedback-form label {
+    display: block;
+    font-weight: 650;
+    margin-bottom: .3rem
+}
+
+.feedback-form input[type="text"],
+.feedback-form input[type="tel"],
+.feedback-form input[type="email"],
+.feedback-form textarea {
+    width: 100%
+}
+
+.feedback-form textarea {
+    min-height: 150px
+}
+
+.choice-list {
+    display: grid;
+    gap: .45rem
+}
+
+.choice-list label {
+    font-weight: 400
+}
+
+.form-actions {
+    display: flex;
+    gap: .75rem
+}
+
+.form-actions button {
+    padding: 10px 15px;
+    border-radius: 9px;
+    border: 0;
+    cursor: pointer
+}
+
+.form-actions button[type="submit"] {
+    background: var(--accent);
+    color: #111
+}
+
+.form-actions button[type="reset"] {
+    background: #313946;
+    color: #fff
+}
+
+.photo-puzzle {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 4px;
+    table-layout: fixed
+}
+
+.photo-puzzle th,
+.photo-puzzle td {
+    border: 1px solid #4d5663;
+    text-align: center
+}
+
+.photo-puzzle th,
+.photo-puzzle tfoot td {
+    padding: .75rem;
+    background: #171d26
+}
+
+.tile {
+    height: 74px;
+    background-image: url("../images/one-shot.jpg");
+    background-size: 600% 600%;
+    color: transparent;
+    transition: transform .2s, filter .2s
+}
+
+.tile:hover {
+    filter: brightness(1.25);
+    transform: scale(.97)
+}
+
+.reference-image {
+    width: 100%;
+    border-radius: 12px
+}
+
+.puzzle-buttons {
+    display: flex;
+    gap: .7rem;
+    margin-top: 1rem
+}
+
+#problem-screen {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    background: #000;
+    cursor: none
+}
+
+#problem-screen.active {
+    display: block
+}
+
+#problem-screen iframe {
+    width: 100%;
+    height: 100%;
+    border: 0
+}
+
+#problem-exit {
+    position: fixed;
+    right: 18px;
+    top: 18px;
+    z-index: 101;
+    opacity: 0;
+    padding: 10px 16px;
+    border-radius: 99px
+}
+
+#problem-screen:hover #problem-exit,
+#problem-exit:focus {
+    opacity: 1
+}
+
+@media(max-width:850px) {
+    .photo-grid {
+        columns: 2 280px
+    }
+
+    .two-column {
+        grid-template-columns: 1fr
+    }
+
+    .tools {
+        grid-template-columns: 1fr 1fr
+    }
+
+    .site-footer {
+        flex-direction: column
+    }
+}
+
+@media(max-width:560px) {
+    .site-header {
+        align-items: flex-start;
+        gap: .7rem;
+        flex-direction: column
+    }
+
+    .photo-grid {
+        columns: 1
+    }
+
+    .tools {
+        grid-template-columns: 1fr
+    }
+
+    .hero {
+        min-height: 72vh
+    }
+
+    .tile {
+        height: 48px
+    }
+
+    .hero-inner,
+    .page-shell {
+        padding-left: 1rem;
+        padding-right: 1rem
+    }
+}
